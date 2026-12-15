@@ -14,7 +14,7 @@ Fourth-year student studying International Relations and Economics with a minor 
 
 ## Currently building
 
-An interactive dashboard mapping EV registrations before and after the repeal of the EV tax credit using Atlas EV Hub data complied from state DMVs. Ask me about it!
+An interactive dashboard mapping EV registrations before and after the 2025 repeal of the federal EV tax credit using Atlas EV Hub data complied from state DMVs. Ask me about it!
 
 ## Recent projects
 | Status | Project |
