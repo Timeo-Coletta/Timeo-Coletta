@@ -1,6 +1,6 @@
 # Hi, I'm Timeo
 
-Fourth-year student studying International Relations and Economics with a minor in Data Science. I'm interested in using data storytelling to make complex policy questions more accessible. Currently exploring monetary data + public health datasets.
+Fourth-year student studying International Relations and Economics with a minor in Data Science. I'm interested in using data storytelling to make complex policy questions more accessible. Currently exploring monetary data + public health + EV registration datasets.
 
 ---
 
@@ -14,7 +14,7 @@ Fourth-year student studying International Relations and Economics with a minor 
 
 ## Currently building
 
-An interactive dashboard mapping air quality trends across South American cities using OpenAQ open data. Ask me about it!
+An interactive dashboard mapping EV registrations before and after the repeal of the EV tax credit using Atlas EV Hub data complied from state DMVs. Ask me about it!
 
 ## Recent projects
 | Status | Project |
