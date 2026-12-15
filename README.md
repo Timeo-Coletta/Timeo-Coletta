@@ -19,5 +19,5 @@ An interactive dashboard mapping air quality trends across South American cities
 ## Recent projects
 | Status | Project |
 |--------|---------|
-| ✅ Live | Green development project|
-| 🔄 In progress | Air quality dashboard|
+| ✅ Live | Green development project |
+| 🔄 In progress | Impact of the EV Tax Credit Repeal |
